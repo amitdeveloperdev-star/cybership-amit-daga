@@ -1,0 +1,6 @@
+export const upsOAuthSuccessBody = {
+  token_type: 'Bearer',
+  access_token: 'test-access-token',
+  expires_in: 3600
+};
+
